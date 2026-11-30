@@ -40,11 +40,13 @@
     .event-practicals
         .btn
             @include icon(arrow-right-line, after)
-            --btn-min-width: #{columns(3)}
             &::after
                 font-size: 1.3em
                 display: inline-block
                 transform: translateY(17%)
+
+            @include media-breakpoint-up(desktop)
+                --btn-min-width: #{columns(3)}
 
     .event-sidebar
         .event-infos
