@@ -29,6 +29,20 @@
                     height: auto
 
 .events__page
+    .hero-actions
+        .dropdown-share
+            button,
+            .dropdown-menu
+                border: 1px solid var(--color-text)
+            a
+                text-decoration: none
+
+    .event-practicals
+        .btn
+            @include icon(arrow-right-line, after, true)
+            &::after
+                font-size: 1em
+
     .event-sidebar
         .event-infos
             padding-bottom: $spacing-4

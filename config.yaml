@@ -8,3 +8,9 @@ params:
   seo:
     title:
       separator: "•"
+  share_links:
+    enabled: true
+    email: true
+    facebook: false
+    linkedin: true
+    mastodon: true
